@@ -1,0 +1,40 @@
+[
+  {
+    "id": "92addfeb-390d-490f-9ade-88c328a77d6c",
+    "createdAt": "2026-12-22T15:56:23.948Z",
+    "updatedAt": "2026-12-22T15:56:23.948Z",
+    "text": "We suffer more often in imagination than in reality.",
+    "author": "Seneca",
+    "source": "Letters from a Stoic",
+    "tags": [
+      "stoicism"
+    ],
+    "status": "in-progress"
+  },
+  {
+    "id": "dcfb1ab5-3d24-44fd-9f77-b74f7617b520",
+    "createdAt": "2026-12-22T15:56:23.948Z",
+    "updatedAt": "2026-12-22T16:12:18.483Z",
+    "text": "The best way out is always through.",
+    "author": "Robert Frost",
+    "source": "A Servant to Servants",
+    "tags": [
+      "courage",
+      "work"
+    ],
+    "status": "not-started"
+  },
+  {
+    "id": "4918e9a0-7474-4f1a-8361-8ce77ac0c6a6",
+    "createdAt": "2026-12-22T15:56:23.948Z",
+    "updatedAt": "2026-12-22T16:12:25.599Z",
+    "text": "What we do now echoes in eternity.",
+    "author": "Marcus Aurelius",
+    "tags": [
+      "stoicism",
+      "work"
+    ],
+    "notes": "Popularised by the film Gladiator.",
+    "status": "not-started"
+  }
+]

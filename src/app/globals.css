@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* System fonts: no download needed, so the app works offline. */
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Keyboard focus: a clear ring on whatever Tab lands on.
+   :focus-visible skips the ring for mouse clicks. */
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid #f59e0b; /* amber */
+  outline-offset: 2px;
+}
+
+/* Skip link: hidden until focused with Tab. */
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -3rem;
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
